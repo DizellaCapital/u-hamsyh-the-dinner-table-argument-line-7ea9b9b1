@@ -1,27 +1,29 @@
-"""The Dinner Table Argument Line — ice in red wine.
+"""Dinner-table argument line, v2: cutting spaghetti with a knife.
 
-Writes one unpopular food-opinion sentence to /output/entry.txt.
-Stdlib only, deterministic, no network, no randomness.
-The line is a first-person confession at the writer's own wedding:
-the opinion (ice belongs in red wine) is the act itself, and the
-closing clause reframes the toast as the verdict on the vows.
+One first-person sentence. The opinion breaks a dinner-table taboo every
+guest knows (never cut spaghetti); the scene is the punishment, doubled:
+disowned once for the act, once for confessing it. Stdlib only, no I/O
+beyond the entry file, no network, no randomness, byte-identical on
+every run.
 """
 
 import os
 
-TEXT = (
-    "I put ice in my red wine at my own wedding, "
-    "and the toast still tasted better than the vows."
+LINE = (
+    "I cut my spaghetti with a knife, and my Italian grandmother "
+    "has disowned me twice \u2014 once for the knife, "
+    "once for telling her."
 )
 
 
-def main() -> None:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(TEXT)
+def write_entry() -> str:
+    target = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(target, exist_ok=True)
+    entry_path = os.path.join(target, "entry.txt")
+    with open(entry_path, "w", encoding="utf-8") as handle:
+        handle.write(LINE)
+    return entry_path
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()

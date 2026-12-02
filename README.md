@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "The Dinner Table Argument Line"](https://make.fu
 
 ## The line
 
-> I put ice in my red wine at my own wedding, and the toast still tasted better than the vows.
+> I cut my spaghetti with a knife, and my Italian grandmother has disowned me twice — once for the knife, once for telling her.
 
-92 characters, 20 words, one sentence. Ice in red wine is the opinion every table has a stake in; the wedding is the scene, and the last clause turns the toast into the verdict.
+125 characters, 24 words, one sentence. Cutting spaghetti is the table rule everyone knows; the Italian grandmother is the named person who enforces it, and the last clause turns the punishment into the joke — disowned twice, once for the act and once for confessing it.
 
 ## How it runs
 
